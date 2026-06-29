@@ -1,0 +1,27 @@
+<!doctype html>
+<html>
+  <head>
+    <title>Good Consent</title>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments)}
+      gtag('consent', 'default', {
+        ad_storage: 'denied',
+        analytics_storage: 'denied'
+      });
+    </script>
+  </head>
+  <body>
+    <a href="/privacy">Privacy Policy</a>
+    <a href="/cookies">Cookie Policy</a>
+    <button id="manage-cookies">Manage cookies</button>
+    <div id="cookie-banner" role="dialog" aria-modal="true" aria-label="Cookie consent banner">
+      <h2>Cookie consent</h2>
+      <p>We use necessary cookies and optional analytics, marketing, preferences, and statistics cookies. Last updated policy version 2026-06.</p>
+      <button id="accept-all">Accept all cookies</button>
+      <button id="reject-all">Reject all cookies</button>
+      <button id="preferences">Manage preferences</button>
+    </div>
+    <script src="src/consent.js"></script>
+  </body>
+</html>

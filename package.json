@@ -1,0 +1,16 @@
+{
+  "name": "cookie-consent-doctor",
+  "version": "0.1.0",
+  "description": "Audit websites and frontend code for cookie consent banners, privacy links, analytics gating, reject buttons, withdrawal controls, and consent persistence hygiene.",
+  "type": "module",
+  "bin": { "cookie-consent-doctor": "./bin/cookie-consent-doctor.js" },
+  "scripts": {
+    "test": "node --test",
+    "check": "node --test && node bin/cookie-consent-doctor.js examples/good --profile strict --fail-on-warning && sh -c 'node bin/cookie-consent-doctor.js examples/bad --fail-on-error >/tmp/cookie-consent-bad.txt; test $? -eq 1'"
+  },
+  "keywords": ["cookie", "consent", "privacy", "gdpr", "analytics", "frontend", "cli"],
+  "author": "funnyhcat-dotcom",
+  "license": "MIT",
+  "engines": { "node": ">=18" },
+  "files": ["bin", "src", "examples", "docs", "README.md", "LICENSE"]
+}
